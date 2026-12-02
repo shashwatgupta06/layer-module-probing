@@ -1,0 +1,6 @@
+third_party/
+data/
+runs/
+*.pdf
+__pycache__/
+.venv/

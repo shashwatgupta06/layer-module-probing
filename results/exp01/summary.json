@@ -1,0 +1,34 @@
+{
+  "ours": {
+    "baseline_RC2@100": 59.65,
+    "Act@100": 50.0,
+    "best_module_last_layer": "LN1",
+    "G_module": 1.75,
+    "best_RC2_layer": 6,
+    "G_layer": 8.45,
+    "best_Act_layer": 4,
+    "best_Act": 71.0,
+    "oracle_location": "Act@layer4",
+    "oracle": 71.0,
+    "G_joint": 11.35
+  },
+  "paper": {
+    "baseline_RC2@100": 60.1,
+    "Act@100": 49.65,
+    "best_module_last_layer": "LN1",
+    "G_module": 1.3,
+    "best_RC2_layer": 6,
+    "G_layer": 8.15,
+    "best_Act_layer": 4,
+    "best_Act": 70.6,
+    "oracle_location": "Act@layer4",
+    "oracle": 70.6,
+    "G_joint": 10.5
+  },
+  "diff_ours_minus_paper": {
+    "mean": 0.05,
+    "mean_abs": 0.19,
+    "max_abs": 1.55,
+    "pearson_r": 0.9992
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arm": "probe",
+  "mode": "connector",
+  "locs": [
+    [
+      11,
+      "RC2"
+    ],
+    [
+      7,
+      "MHA"
+    ],
+    [
+      6,
+      "RC2"
+    ],
+    [
+      11,
+      "LN1"
+    ],
+    [
+      7,
+      "Act"
+    ],
+    [
+      6,
+      "LN1"
+    ]
+  ],
+  "connector_in": 6912,
+  "connector_params_M": 106.18,
+  "samples": 240000,
+  "bs": 32,
+  "lr_conn": 0.001,
+  "lr_lm": null,
+  "train_minutes": 75.1,
+  "peak_vram_GB": 10.68,
+  "scores": {
+    "count": 46.89,
+    "spatial": 54.85,
+    "clevr": 45.9,
+    "figure": 50.06,
+    "icon": 47.24,
+    "raven": 15.43,
+    "mean": 43.4
+  },
+  "eval_minutes": 4.7
+}

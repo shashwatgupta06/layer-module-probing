@@ -1,0 +1,70 @@
+{
+  "skills": [
+    "count",
+    "spatial",
+    "clevr",
+    "figure",
+    "icon",
+    "raven"
+  ],
+  "added": [
+    "raven"
+  ],
+  "screen": {
+    "ai2d": {
+      "best": "Act@7",
+      "best_score": 28.943,
+      "RC2@11": 26.342,
+      "question_only": 25.336,
+      "margin": 2.6,
+      "se": 1.28,
+      "margin_in_se": 2.04,
+      "passes_2se": true,
+      "passes": false
+    },
+    "raven": {
+      "best": "LN1@6",
+      "best_score": 27.692,
+      "RC2@11": 11.304,
+      "question_only": 13.645,
+      "margin": 16.39,
+      "se": 0.82,
+      "margin_in_se": 20.01,
+      "passes_2se": true,
+      "passes": true
+    },
+    "gqa": {
+      "best": "RC2@6",
+      "best_score": 47.4,
+      "RC2@11": 44.65,
+      "question_only": 40.15,
+      "margin": 2.75,
+      "se": 1.11,
+      "margin_in_se": 2.47,
+      "passes_2se": true,
+      "passes": false
+    },
+    "qins": {
+      "best": "RC2@0",
+      "best_score": 48.75,
+      "RC2@11": 48.55,
+      "question_only": 48.65,
+      "margin": 0.2,
+      "se": 1.12,
+      "margin_in_se": 0.18,
+      "passes_2se": false,
+      "passes": false
+    },
+    "sat": {
+      "best": "LN1@0",
+      "best_score": 52.6,
+      "RC2@11": 49.95,
+      "question_only": 50.05,
+      "margin": 2.65,
+      "se": 1.12,
+      "margin_in_se": 2.37,
+      "passes_2se": true,
+      "passes": false
+    }
+  }
+}
